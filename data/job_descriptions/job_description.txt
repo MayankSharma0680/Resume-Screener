@@ -1,0 +1,6 @@
+We are looking for a Senior ML Engineer with 5+ years of experience.
+Required skills: Python, PyTorch, TensorFlow, MLOps, Docker, Kubernetes,
+FastAPI, SQL, distributed training, model deployment at scale.
+Nice to have: Rust, Spark, Ray, Triton Inference Server.
+Responsibilities: design and train large language models, build ML pipelines,
+collaborate with product and data engineering teams.

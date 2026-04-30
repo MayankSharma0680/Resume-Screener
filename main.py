@@ -13,6 +13,7 @@ Then: streamlit run app.py   (in a second terminal)
 import os
 import time
 import uvicorn
+import numpy
 
 from config import RESUME_DIR, JD_DIR, FEEDBACK_DIR, API_PORT
 
